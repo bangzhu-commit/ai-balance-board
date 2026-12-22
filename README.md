@@ -6,7 +6,13 @@ macOS 桌面悬浮看板，集中查看 AI 工具的最近额度。后台按约 
 
 **普通用户请选择上方应用 ZIP，不要下载 GitHub 的 “Source code”。** 仅支持 Apple Silicon（M 系列芯片）、macOS 14 或更新版本，不支持 Intel Mac。
 
-v0.7.3 为预览版。应用使用 ad-hoc 签名，尚无 Developer ID 签名、公证或自动更新；macOS 可能阻止打开下载包。首次提示“无法验证开发者”时，确认下载来源及校验值后，可按[首次拦截处理步骤](docs/installation.md#首次打开被-macos-拦截)在系统设置中为这个 app 授权；若提示损坏或恶意软件，请停止安装。不要关闭 Gatekeeper 等系统防护。项目采用 [MIT License](LICENSE)。
+v0.7.3 为预览版。应用使用 ad-hoc 签名，尚无 Developer ID 签名、公证或自动更新；macOS 可能阻止打开下载包。首次提示“无法验证开发者”时，确认下载来源及校验值后，可按[首次拦截处理步骤](docs/installation.md#首次打开被-macos-拦截)在系统设置中为这个 app 授权；若提示损坏或恶意软件，请停止安装。不要关闭 Gatekeeper 等系统防护。上方下载的 v0.7.3 仍适用 [MIT 许可](https://github.com/bangzhu-commit/ai-balance-board/blob/v0.7.3/LICENSE)。
+
+## 许可
+
+自引入新许可的提交起，本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，源码可见。此前按 MIT 发布的版本继续适用原许可。
+
+独立开发者仍可按第 2(c) 条使用 Claude 或 Claude Code 开发自己的项目。第 2(a) 条排除的是 Anthropic、其关联方及条款列明的其他主体。使用这些工具不会授予 Anthropic 留存本项目内容、用其训练或评测模型等权利。上传前请核对服务的数据处理条款。
 
 ## 新用户：下载与开始
 
